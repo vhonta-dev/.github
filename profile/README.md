@@ -1,3 +1,7 @@
+<a href="https://vhonta.dev/">
+  <img src="https://raw.githubusercontent.com/vhonta-dev/.github/main/assets/logo.png" alt="vhonta.dev logo" width="128" height="128">
+</a>
+
 # vhonta.dev
 
 Hi, I'm [Vitalii Honta](https://github.com/vitaliihonta), a software engineer based in Prague.
