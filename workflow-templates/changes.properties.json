@@ -1,0 +1,6 @@
+{
+  "name": "Pull request change check",
+  "description": "Check changed lines for whitespace errors using Git. Add project-specific build, lint, and test jobs as needed.",
+  "iconName": "octicon git-pull-request",
+  "categories": ["Continuous integration"]
+}
